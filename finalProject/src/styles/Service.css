@@ -1,0 +1,69 @@
+
+.service1,
+.service2,
+.service3 {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.service1 h1,
+.service2 h2,
+.service3 h2 {
+    color: #1f2a44;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+
+.service1 img,
+.service2 img,
+.service3 img {
+    width: 120px;
+    height: auto;
+    margin: 10px 0 15px 0;
+    display: block;
+}
+
+
+.service1 p,
+.service2 p,
+.service3 p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+.service1 ul,
+.service2 ul,
+.service3 ul {
+    padding-left: 20px;
+}
+
+.service1 ul li,
+.service2 ul li,
+.service3 ul li {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .service1,
+    .service2,
+    .service3 {
+        padding: 15px;
+        margin: 15px;
+    }
+
+    .service1 img,
+    .service2 img,
+    .service3 img {
+        width: 200px;
+        height: 100px;
+    }
+}

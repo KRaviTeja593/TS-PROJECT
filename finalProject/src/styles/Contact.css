@@ -1,0 +1,63 @@
+/* Container for contact information */
+.contact {
+    max-width: 800px;
+    margin: 40px auto 20px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.contact p {
+    font-size: 1rem;
+    color: #555;
+    margin: 6px 0;
+}
+
+.contact b {
+    display: block;
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Contact form container */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-size: 0.95rem;
+}
+
+/* Inputs and textarea */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Submit button */
+.submitbutton {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
